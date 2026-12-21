@@ -1,0 +1,3 @@
+     number of electrons       =       192.00
+     number of Kohn-Sham states=          115
+     EXX grid:    64585 G-vectors     FFT dimensions: (  81,  81,  96)

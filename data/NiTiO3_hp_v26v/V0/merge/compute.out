@@ -1,0 +1,128 @@
+
+     Program HP v.7.2 starts on 20Nov2026 at 18:11:30 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI), running on    56 processors
+
+     MPI processes distributed on     1 nodes
+     K-points division:     npool     =       2
+     R & G space division:  proc/nbgrp/npool/nimage =      28
+     169219 MiB available memory on the printing compute node when the environment starts
+ 
+
+     =---------------------------------------------------------------------------=
+
+           Calculation of Hubbard parameters using the HP code based on DFPT      
+
+               Please cite the following papers when using this program:          
+
+                 - HP code : Comput. Phys. Commun. 279, 108455 (2022).            
+
+                 - Theory  : Phys. Rev. B 98,  085127 (2018) and                  
+
+                             Phys. Rev. B 103, 045141 (2021).                     
+
+     =-----------------------------------------------------------------------------=
+
+     Reading xml data from directory:
+
+     ./work/hp_v0.save/
+     file Ni.pbe-n-kjpaw_psl.0.1.UPF: wavefunction(s)  4S 3D renormalized
+     file Ni.pbe-n-kjpaw_psl.0.1.UPF: wavefunction(s)  4S 3D renormalized
+     file Ti.pbe-spn-kjpaw_psl.1.0.0.UPF: wavefunction(s)  3S 3P 3D renormalized
+     file O.pbe-n-kjpaw_psl.1.0.0.UPF: wavefunction(s)  2S 2P renormalized
+
+     IMPORTANT: XC functional enforced from input :
+     Exchange-correlation= PBE
+                           (   1   4   3   4   0   0   0)
+     Any further DFT definition will be discarded
+     Please, verify this is what you really want
+
+ 
+     Parallelization info
+     --------------------
+     sticks:   dense  smooth     PW     G-vecs:    dense   smooth      PW
+     Min         569     170     49                34003     5588     851
+     Max         570     171     50                34006     5590     853
+     Sum       15945    4783   1375               952115   156495   23851
+ 
+     Using Slab Decomposition
+ 
+     Reading collected, re-writing distributed wavefunctions
+ 
+
+     bravais-lattice index     =             0
+     lattice parameter (alat)  =       18.1908 (a.u.)
+     unit-cell volume          =     1355.8250 (a.u.)^3
+     number of atoms/cell      =            20
+     number of atomic types    =             4
+     kinetic-energy cut-off    =         90.00 (Ry)
+     charge density cut-off    =       1200.00 (Ry)
+     conv. thresh. for NSCF    =       1.0E-11
+     conv. thresh. for chi     =       1.0E-08
+     Input Hubbard parameters (in eV):
+       U ( 1)                     =   5.00000E+00
+       U ( 2)                     =   5.00000E+00
+
+     celldm(1) = 18.19078  celldm(2) =  0.00000  celldm(3) =  0.00000
+     celldm(4) =  0.00000  celldm(5) =  0.00000  celldm(6) =  0.00000
+
+     crystal axes: (cart. coord. in units of alat)
+               a(1) = (  0.2611 -0.1508  0.9535 )  
+               a(2) = ( -0.2611 -0.1508  0.9535 )  
+               a(3) = (  0.0000 -0.6031  0.9535 )  
+
+     reciprocal axes: (cart. coord. in units 2 pi/alat)
+               b(1) = (  1.9147  1.1054  0.6992 )  
+               b(2) = ( -1.9147  1.1054  0.6992 )  
+               b(3) = (  0.0000 -2.2109 -0.3496 )  
+
+     Atoms inside the unit cell (Cartesian axes):
+     site n.  atom      mass           positions (alat units)
+        1      Ni1    58.6934   tau(  1) = (  0.00000 -0.60308  1.45467  )
+        2      Ni2    58.6934   tau(  2) = ( -0.00000 -0.60309  1.88241  )
+        3      Ni2    58.6934   tau(  3) = (  0.00000 -0.30154  0.97795  )
+        4      Ni1    58.6934   tau(  4) = ( -0.00000 -0.30154  1.40568  )
+        5      Ti     47.8670   tau(  5) = (  0.00000 -0.60308  1.15844  )
+        6      Ti     47.8670   tau(  6) = (  0.00000 -0.60308  2.17864  )
+        7      O      15.9990   tau(  7) = ( -0.10059 -0.15752  0.60057  )
+        8      O      15.9990   tau(  8) = (  0.08612 -0.16588  0.82961  )
+        9      O      15.9990   tau(  9) = ( -0.18672 -0.59473  1.78306  )
+       10      Ti     47.8670   tau( 10) = ( -0.00000 -0.30154  0.68171  )
+       11      Ti     47.8670   tau( 11) = ( -0.00000 -0.30154  1.70192  )
+       12      O      15.9990   tau( 12) = ( -0.08612 -0.73875  2.03075  )
+       13      O      15.9990   tau( 13) = ( -0.10059 -0.45906  1.07730  )
+       14      O      15.9990   tau( 14) = (  0.18672 -0.30990  1.07730  )
+       15      O      15.9990   tau( 15) = (  0.08612 -0.46742  1.30633  )
+       16      O      15.9990   tau( 16) = (  0.10059 -0.74711  2.25979  )
+       17      O      15.9990   tau( 17) = ( -0.18671 -0.29319  1.30633  )
+       18      O      15.9990   tau( 18) = ( -0.08612 -0.43721  1.55402  )
+       19      O      15.9990   tau( 19) = (  0.18671 -0.61144  1.55403  )
+       20      O      15.9990   tau( 20) = (  0.10059 -0.44557  1.78306  )
+
+     List of  4 atoms which will be perturbed (one at a time):
+
+        1      Ni1    58.6934   tau( 1) = (  0.00000 -0.60308  1.45467  )
+        2      Ni2    58.6934   tau( 2) = ( -0.00000 -0.60309  1.88241  )
+        3      Ni2    58.6934   tau( 3) = (  0.00000 -0.30154  0.97795  )
+        4      Ni1    58.6934   tau( 4) = ( -0.00000 -0.30154  1.40568  )
+
+     Post-processing calculation of Hubbard parameters ...
+
+ 
+     HP           :      4.25s CPU      4.73s WALL
+
+ 
+   This run was terminated on:  18:11:35  20Nov2026            
+
+=------------------------------------------------------------------------------=
+   JOB DONE.
+=------------------------------------------------------------------------------=

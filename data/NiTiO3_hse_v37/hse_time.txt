@@ -1,0 +1,20 @@
+JOB DONE: True | PBE iter: 37 | tamamlanan dis EXX dongusu: 4
+  dongu 0 sonu cpu = 989.1 s
+  dongu 1 sonu cpu = 7319.4 s
+  dongu 2 sonu cpu = 13442.9 s
+  dongu 3 sonu cpu = 19476.5 s
+  dexx = 0.02286394
+  dexx = 0.00098128
+  dexx = 0.00006025
+  son E = ['-2198.89215772'] | son cpu = 19476.5 s
+  wall: ['PWSCF        :      6h55m CPU      6h59m WALL']
+JobID|State|Elapsed|MaxRSS|AllocCPUS
+7071010_0|FAILED|07:00:02||112
+7071010_0.batch|FAILED|07:00:02|8260K|56
+7071010_0.extern|COMPLETED|07:00:02|12K|112
+7071010_0.0|COMPLETED|06:59:54|164237044K|112
+     atom   2 (R=0.087)  charge= 15.4942  magn= -1.6868
+     atom   3 (R=0.080)  charge=  8.1808  magn= -0.0293
+     atom   4 (R=0.080)  charge=  8.1807  magn=  0.0293
+     atom   9 (R=0.087)  charge= 15.4944  magn=  1.6868
+     atom  10 (R=0.080)  charge=  8.1807  magn=  0.0293

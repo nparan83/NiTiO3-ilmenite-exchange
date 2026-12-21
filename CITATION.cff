@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite the dataset and the associated article."
+title: "NiTiO3 exchange benchmark: input files, total energies and analysis scripts"
+type: dataset
+authors:
+  - family-names: Paran
+    given-names: Nejdet
+    affiliation: "Department of Physics, Faculty of Science, Erciyes University, Kayseri, Türkiye"
+    orcid: "https://orcid.org/0000-0003-0317-0438"
+version: "1.0.0"
+date-released: 2026-12-21
+license: CC-BY-4.0
+repository-code: "https://github.com/nparan83/NiTiO3-ilmenite-exchange"
+keywords: [NiTiO3, ilmenite, exchange interactions, DFT+U, HSE06, linear spin-wave theory, Quantum ESPRESSO]

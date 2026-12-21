@@ -1,0 +1,3 @@
+Ni-Ni [(np.float64(2.941), 3), (np.float64(4.116), 1), (np.float64(5.028), 6), (np.float64(5.43), 6), (np.float64(5.825), 3), (np.float64(5.835), 3)]
+Ni-O [(np.float64(2.042), 3), (np.float64(2.104), 3)]
+Ti-O [(np.float64(1.866), 3), (np.float64(2.091), 3)]

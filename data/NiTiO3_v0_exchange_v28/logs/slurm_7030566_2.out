@@ -1,0 +1,17 @@
+array.slurm: OK
+cases.tsv: OK
+check_final.py: OK
+cleanup_finished_wfc.py: OK
+collect_results.sh: OK
+environment.sh: OK
+pseudo.sha256: OK
+source.json: OK
+submit.sh: OK
+v0_u661_cfg01/scf.in: OK
+v0_u661_cfg02/scf.in: OK
+v0_u661_cfg03/scf.in: OK
+v0_u661_cfg04/scf.in: OK
+../NiTiO3_pbe20_ni10_v5/pseudo/Ni.pbe-n-kjpaw_psl.0.1.UPF: OK
+../NiTiO3_pbe20_ni10_v5/pseudo/Ti.pbe-spn-kjpaw_psl.1.0.0.UPF: OK
+../NiTiO3_pbe20_ni10_v5/pseudo/O.pbe-n-kjpaw_psl.1.0.0.UPF: OK
+Intel-64 setup finished.

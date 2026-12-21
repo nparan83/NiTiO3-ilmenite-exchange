@@ -1,0 +1,14 @@
+nc_u661_cfg02: OK | nk=['36'] | wall=['15m44.72s '] | E_son=['-2214.88618516']
+nc_u661_cfg03: OK | nk=['36'] | wall=['15m 8.27s '] | E_son=['-2214.88613153']
+NC PBE+U cfg03-A = +0.1824 meV/Ni  (PAW: -0.1917; kabul araligi +-0.15)
+nc_hse_cfg02: BITMEDI | nk=['36'] | wall=[] | E_son=['-2215.22492342']
+HSE: tamamlanan dis EXX dongusu = 0
+  son cpu damgasi = 798.1 s
+JobID             State    Elapsed  AllocCPUS 
+------------ ---------- ---------- ---------- 
+7053425_0     COMPLETED   00:15:57         56 
+7053425_1     COMPLETED   00:15:17         56 
+7053425_2        FAILED   00:13:57         56 
+     number of electrons       =       192.00
+     number of Kohn-Sham states=          115
+     EXX grid:    64585 G-vectors     FFT dimensions: (  81,  81,  96)

@@ -1,0 +1,39 @@
+Currently Loaded Modulefiles:
+ 1) /arf/sw/modulefiles/comp/oneapi/2023-modules/ccl/2021.8.0 <aL>                  
+ 2) /arf/sw/modulefiles/comp/oneapi/2023-modules/clck/2021.7.2 <aL>                 
+ 3) /arf/sw/modulefiles/comp/oneapi/2023-modules/tbb/2021.8.0 <aL>                  
+ 4) /arf/sw/modulefiles/comp/oneapi/2023-modules/tbb32/2021.8.0 <aL>                
+ 5) /arf/sw/modulefiles/comp/oneapi/2023-modules/compiler-rt/2023.0.0 <aL>          
+ 6) /arf/sw/modulefiles/comp/oneapi/2023-modules/mkl/2023.0.0 <aL>                  
+ 7) /arf/sw/modulefiles/comp/oneapi/2023-modules/compiler-rt32/2023.0.0 <aL>        
+ 8) /arf/sw/modulefiles/comp/oneapi/2023-modules/mkl32/2023.0.0 <aL>                
+ 9) /arf/sw/modulefiles/comp/oneapi/2023-modules/dal/2023.0.0 <aL>                  
+10) /arf/sw/modulefiles/comp/oneapi/2023-modules/debugger/2023.0.0 <aL>             
+11) /arf/sw/modulefiles/comp/oneapi/2023-modules/dev-utilities/2021.8.0 <aL>        
+12) /arf/sw/modulefiles/comp/oneapi/2023-modules/dnnl/2023.0.0 <aL>                 
+13) /arf/sw/modulefiles/comp/oneapi/2023-modules/dnnl-cpu-gomp/2023.0.0 <aL>        
+14) /arf/sw/modulefiles/comp/oneapi/2023-modules/dnnl-cpu-iomp/2023.0.0 <aL>        
+15) /arf/sw/modulefiles/comp/oneapi/2023-modules/dnnl-cpu-tbb/2023.0.0 <aL>         
+16) /arf/sw/modulefiles/comp/oneapi/2023-modules/dpct/2023.0.0 <aL>                 
+17) /arf/sw/modulefiles/comp/oneapi/2023-modules/dpl/2022.0.0 <aL>                  
+18) /arf/sw/modulefiles/comp/oneapi/2023-modules/icc/2023.0.0 <aL>                  
+19) /arf/sw/modulefiles/comp/oneapi/2023-modules/icc32/2023.0.0 <aL>                
+20) /arf/sw/modulefiles/comp/oneapi/2023-modules/init_opencl/2023.0.0 <aL>          
+21) /arf/sw/modulefiles/comp/oneapi/2023-modules/inspector/2023.0.0 <aL>            
+22) /arf/sw/modulefiles/comp/oneapi/2023-modules/intel_ippcp_ia32/2021.6.3 <aL>     
+23) /arf/sw/modulefiles/comp/oneapi/2023-modules/intel_ippcp_intel64/2021.6.3 <aL>  
+24) /arf/sw/modulefiles/comp/oneapi/2023-modules/intel_ipp_ia32/2021.7.0 <aL>       
+25) /arf/sw/modulefiles/comp/oneapi/2023-modules/intel_ipp_intel64/2021.7.0 <aL>    
+26) /arf/sw/modulefiles/comp/oneapi/2023-modules/mpi/2021.8.0 <aL>                  
+27) /arf/sw/modulefiles/comp/oneapi/2023-modules/oclfpga/2023.0.0 <aL>              
+28) /arf/sw/modulefiles/comp/oneapi/2023-modules/compiler/2023.0.0 <aL>             
+29) /arf/sw/modulefiles/comp/oneapi/2023-modules/compiler32/2023.0.0 <aL>           
+30) /arf/sw/modulefiles/comp/oneapi/2023-modules/advisor/2023.0.0 <aL>              
+31) /arf/sw/modulefiles/comp/oneapi/2023-modules/vpl/2023.0.0 <aL>                  
+32) /arf/sw/modulefiles/comp/oneapi/2023-modules/itac/2021.8.0 <aL>                 
+33) /arf/sw/modulefiles/comp/oneapi/2023-modules/vtune/2023.0.0 <aL>                
+34) comp/oneapi/2023                                                                
+35) lib/hdf5/1.14.3-oneapi-2023.0                                                   
+
+Key:
+<module-tag>  <aL>=auto-loaded  

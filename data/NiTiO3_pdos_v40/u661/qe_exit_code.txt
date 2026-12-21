@@ -1,0 +1,3 @@
+pw 0
+projwfc 0
+temizlik OK

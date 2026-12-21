@@ -1,0 +1,7 @@
+PAW PBE+U 6.61         n_eig= 7488  E_F= 10.8309  VBM=  8.9591  CBM= 12.0898  gap= 3.131 eV
+NC PBE                 n_eig= 8280  E_F= 11.7124  VBM= 11.0594  CBM= 12.2151  gap= 1.156 eV
+NC PBE+U 6.61          n_eig= 8280  E_F= 10.6927  VBM=  9.9829  CBM= 13.1677  gap= 3.185 eV
+NC HSE06 (dongu 3)     n_eig= 8280  E_F= 10.8963  VBM=  9.2953  CBM= 13.5801  gap= 4.285 eV
+NiTiO3_k2_v29/v0_ti4_cfg02 n_eig= 7488  E_F= 10.8154  VBM=  9.1616  CBM= 12.6596  gap= 3.498 eV
+NiTiO3_k2_v30/v0_ti6_cfg02 n_eig= 7488  E_F= 10.8034  VBM=  9.2674  CBM= 12.9980  gap= 3.731 eV
+NiTiO3_k2_v29/v0_op6_cfg02 n_eig= 7488  E_F=  9.8133  VBM=  7.7177  CBM= 11.2472  gap= 3.529 eV

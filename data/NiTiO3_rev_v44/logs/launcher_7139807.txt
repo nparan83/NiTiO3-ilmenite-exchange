@@ -1,0 +1,2 @@
+/arf/sw/comp/oneapi/2023.0/mpi/2021.8.0//bin/mpirun
+/arf/sw/apps/espresso/7.2-oneapi-2023.0/bin/pw.x

@@ -1,0 +1,33 @@
+{
+  "purpose": "Normal-volume 20-atom four-state exchange screen with two new SCFs.",
+  "U_input_eV": 5.0,
+  "Ni_per_cell": 4,
+  "V22_archive": "NiTiO3_geometry_v22_results.tar.gz",
+  "V22_archive_sha256": "e583ba3739523471fc9b66624302c4d1e361eb98ef612ae485cb81e128964e90",
+  "V22_verification_sha256": "0082738bc21c9e68ad4b2e7ee3552807fc9e7fa6568a1bc591b8b8cd2c87ed89",
+  "V22_reference_configurations": [
+    "cfg_02",
+    "cfg_03"
+  ],
+  "base_member": "NiTiO3_geometry_v22/v0_u5_afm/scf.in",
+  "base_member_sha256": "223a38a09ca1d4d31f564014184568e9b019330754d3fbdc18c767eea0df1bff",
+  "local_contrast_file": "results/v0_exchange_screen.json",
+  "local_contrast_sha256": "65bbb0224fd87cbb8e0c0e0c1e94ce57e385b5936719085ac4f1d03946034102",
+  "cases": [
+    {
+      "case": "v0_u5_fm",
+      "configuration": "cfg_01",
+      "expected_Ni_spins": "++++",
+      "input_member": "v0_u5_fm/scf.in",
+      "input_sha256": "3f7d9d22de15fcbfa42ec880966c2d17c41efc4d12a99d39e8f8a0610828fff1"
+    },
+    {
+      "case": "v0_u5_cfg04",
+      "configuration": "cfg_04",
+      "expected_Ni_spins": "++--",
+      "input_member": "v0_u5_cfg04/scf.in",
+      "input_sha256": "62c1b5ab9d0b11ef3dc9cd4596e222f073e867b380f5d9a77a28229b38d3d30b"
+    }
+  ],
+  "max_requested_core_hours": 224
+}

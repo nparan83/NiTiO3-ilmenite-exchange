@@ -1,0 +1,14 @@
+{
+  "atom": 4,
+  "q": 7,
+  "status": "RESPONSE_VERIFIED",
+  "launcher_exit": 0,
+  "CG100_verified": true,
+  "NSCF_bands_completed": true,
+  "NSCF_eigenvalue_warnings": [],
+  "time_limit_reported": false,
+  "response_converged": true,
+  "private_save_regular_bytes_removed": 4766849255,
+  "cleanup_files": 0,
+  "cleanup_bytes": 0
+}

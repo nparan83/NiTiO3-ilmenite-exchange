@@ -1,0 +1,11 @@
+case	configuration	variant
+base_cfg_01	cfg_01	base
+base_cfg_02	cfg_02	base
+mesh_cfg_01	cfg_01	mesh
+mesh_cfg_02	cfg_02	mesh
+mesh_cfg_05	cfg_05	mesh
+mesh_cfg_09	cfg_09	mesh
+cutoff_cfg_01	cfg_01	cutoff
+cutoff_cfg_02	cfg_02	cutoff
+cutoff_cfg_05	cfg_05	cutoff
+cutoff_cfg_09	cfg_09	cutoff

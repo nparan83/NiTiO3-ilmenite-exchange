@@ -1,0 +1,77 @@
+! Matched Ni-3d PBE+U control based on the converged v5 PBE input.
+&CONTROL
+ calculation = 'scf'
+ restart_mode = 'from_scratch'
+ prefix = 'nti_vol04_afm'
+ pseudo_dir = '../../NiTiO3_pbe20_ni10_v5/pseudo'
+ outdir = './work'
+ verbosity = 'high'
+ disk_io = 'low'
+ tprnfor = .true.
+ tstress = .true.
+ max_seconds = 2580
+/
+&SYSTEM
+ ibrav = 0
+ nat = 20
+ ntyp = 4
+ ecutwfc = 90.0
+ ecutrho = 1200.0
+ nspin = 2
+ nbnd = 104
+ occupations = 'smearing'
+ smearing = 'mv'
+ degauss = 0.01
+ nosym = .true.
+ noinv = .false.
+ starting_magnetization(1) = 0.27000000
+ starting_magnetization(2) = -0.27000000
+ starting_magnetization(3) = 0.00000000
+ starting_magnetization(4) = 0.00000000
+/
+&ELECTRONS
+ conv_thr = 1.0d-8
+ electron_maxstep = 100
+ mixing_beta = 0.05
+ mixing_mode = 'plain'
+ diagonalization = 'david'
+ diago_david_ndim = 2
+ diago_thr_init = 1.0d-4
+ startingpot = 'file'
+ startingwfc = 'atomic+random'
+/
+ATOMIC_SPECIES
+Ni1 58.693400 Ni.pbe-n-kjpaw_psl.0.1.UPF
+Ni2 58.693400 Ni.pbe-n-kjpaw_psl.0.1.UPF
+Ti 47.867000 Ti.pbe-spn-kjpaw_psl.1.0.0.UPF
+O 15.999000 O.pbe-n-kjpaw_psl.1.0.0.UPF
+CELL_PARAMETERS angstrom
+2.54689024091720 -1.47044776618997 9.29885130661786
+-2.54689024091720 -1.47044776618997 9.29885130661786
+0.00000000000000 -5.88179106475990 9.29885130661786
+ATOMIC_POSITIONS crystal
+Ni1           0.3503997010        0.3504077739        0.8247979952
+Ni2           0.6495951790        0.6495969235        0.6752043967
+Ti            0.1430744015        0.1430685443        0.9284619650
+Ti            0.8569319294        0.8569302711        0.5715328389
+O             0.0521355921        0.4374772068        0.1407494049
+O             0.5625167170        0.2288922710        0.0782269001
+O             0.2288877844        0.9478627562        0.6928877764
+Ni2           0.3504045312        0.3503989510        0.3247997803
+Ni1           0.6495932507        0.6496007795        0.1751993946
+Ti            0.1430677132        0.1430724605        0.4284645622
+Ti            0.8569274082        0.8569320097        0.0715350228
+O             0.4374873213        0.7711039828        0.9217748522
+O             0.0521470031        0.4374738679        0.6407427716
+O             0.7711152941        0.0521357003        0.3071123018
+O             0.5625236066        0.2288898437        0.5782227167
+O             0.9478653231        0.5625194678        0.8592512922
+O             0.2288906822        0.9478638406        0.1928833020
+O             0.4374740538        0.7711123723        0.4217762845
+O             0.7711087166        0.0521383596        0.8071182737
+O             0.9478537914        0.5625226175        0.3592581680
+K_POINTS automatic
+4 4 4 0 0 0
+HUBBARD ortho-atomic
+U Ni1-3d 5.0
+U Ni2-3d 5.0

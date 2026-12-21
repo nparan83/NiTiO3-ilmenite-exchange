@@ -1,0 +1,263 @@
+{
+  "purpose": "Four-state validation screen at the rounded first V0 linear-response U, not a self-consistent-U or pressure production run.",
+  "U_input_eV": "6.61",
+  "U_choice": "V0 site-table mean 6.6051 eV rounded to two decimals. This value is a first output at U_in=5 eV and q=2x2x2.",
+  "HP_verification_file": "results/hubbard_hp_v26v_verified.json",
+  "HP_verification_sha256": "d2b96b3f6c1b0633f4cd3127f57575faa237d77211709f867a472afeac8d4b78",
+  "HP_archive": "NiTiO3_hp_v26v_results.tar.gz",
+  "HP_archive_sha256": "5c20c95e66a92f0ddcb3e852aa0aae27ca02d7faa3aa75e8a0f01182da0c1283",
+  "cases": [
+    {
+      "case": "v0_u661_cfg01",
+      "configuration": "cfg_01",
+      "U_eV": "6.61",
+      "spins": "++++",
+      "array_index": 0,
+      "input": "v0_u661_cfg01/scf.in",
+      "input_sha256": "00805d5c4dd023eda014d4af5e23dcd723ca8456b1ad6258b122cdcc0aa698ca",
+      "source_archive": "NiTiO3_v0_exchange_v27_results.tar.gz",
+      "source_archive_sha256": "23284eaea9356e16b332afaab9892fa3a4c184ae3403f5acc25192f3c167a521",
+      "source_member": "NiTiO3_v0_exchange_v27/v0_u5_fm/scf.in",
+      "source_input_sha256": "3f7d9d22de15fcbfa42ec880966c2d17c41efc4d12a99d39e8f8a0610828fff1",
+      "source_accounting": [
+        "7003723_0",
+        "COMPLETED",
+        "0:0",
+        "3245",
+        "56",
+        "nti-v0ex27",
+        "arf",
+        "2026-11-17T17:45:03",
+        "2026-11-17T18:17:13",
+        "2026-11-17T19:11:18",
+        "/arf/scratch/nparan/NiTiO3/NiTiO3_v0_exchange_v27"
+      ]
+    },
+    {
+      "case": "v0_u661_cfg02",
+      "configuration": "cfg_02",
+      "U_eV": "6.61",
+      "spins": "+--+",
+      "array_index": 1,
+      "input": "v0_u661_cfg02/scf.in",
+      "input_sha256": "c3e3fc1aee7bad815f83ff5b0c619196fa6465fd9ca74d2afa22af2d98e3dfdc",
+      "source_archive": "NiTiO3_v0_u64_v24_results.tar.gz",
+      "source_archive_sha256": "8529fd4f6bac46716810d6aabc800767d500a03d6338e3a9e96bdbb725a16d29",
+      "source_member": "NiTiO3_v0_u64_v24/v0_u64_afm/scf.in",
+      "source_input_sha256": "493af3b1f10e37ce6d82f9c4bb2d299c4801b465f196afab33456395d4b09452",
+      "source_accounting": [
+        "6996025_0",
+        "COMPLETED",
+        "0:0",
+        "3250",
+        "56",
+        "nti-v0u64",
+        "arf",
+        "2026-11-17T00:11:27",
+        "2026-11-17T10:16:09",
+        "2026-11-17T11:10:19",
+        "/arf/scratch/nparan/NiTiO3/NiTiO3_v0_u64_v24"
+      ]
+    },
+    {
+      "case": "v0_u661_cfg03",
+      "configuration": "cfg_03",
+      "U_eV": "6.61",
+      "spins": "+-+-",
+      "array_index": 2,
+      "input": "v0_u661_cfg03/scf.in",
+      "input_sha256": "7b72090b3c105f8e99a206119b0ca7ce64f91a635191db4220863323503b1f72",
+      "source_archive": "NiTiO3_v0_u64_v24_results.tar.gz",
+      "source_archive_sha256": "8529fd4f6bac46716810d6aabc800767d500a03d6338e3a9e96bdbb725a16d29",
+      "source_member": "NiTiO3_v0_u64_v24/v0_u64_cfg03/scf.in",
+      "source_input_sha256": "d9a78ee9723c819845be93aff281e6ad048bd94c7d0ad223327a6d3c0c4ab62c",
+      "source_accounting": [
+        "6996025_1",
+        "COMPLETED",
+        "0:0",
+        "3798",
+        "56",
+        "nti-v0u64",
+        "arf",
+        "2026-11-17T00:11:27",
+        "2026-11-17T11:10:21",
+        "2026-11-17T12:13:39",
+        "/arf/scratch/nparan/NiTiO3/NiTiO3_v0_u64_v24"
+      ]
+    },
+    {
+      "case": "v0_u661_cfg04",
+      "configuration": "cfg_04",
+      "U_eV": "6.61",
+      "spins": "++--",
+      "array_index": 3,
+      "input": "v0_u661_cfg04/scf.in",
+      "input_sha256": "095e7f7af0717d2db68e54cbac09d0509d971310866e2c92d97773807c197b28",
+      "source_archive": "NiTiO3_v0_exchange_v27_results.tar.gz",
+      "source_archive_sha256": "23284eaea9356e16b332afaab9892fa3a4c184ae3403f5acc25192f3c167a521",
+      "source_member": "NiTiO3_v0_exchange_v27/v0_u5_cfg04/scf.in",
+      "source_input_sha256": "62c1b5ab9d0b11ef3dc9cd4596e222f073e867b380f5d9a77a28229b38d3d30b",
+      "source_accounting": [
+        "7003723_1",
+        "COMPLETED",
+        "0:0",
+        "3258",
+        "56",
+        "nti-v0ex27",
+        "arf",
+        "2026-11-17T17:45:03",
+        "2026-11-17T18:27:19",
+        "2026-11-17T19:21:37",
+        "/arf/scratch/nparan/NiTiO3/NiTiO3_v0_exchange_v27"
+      ]
+    }
+  ],
+  "geometry": "V0",
+  "geometry_XML_sha256": "ab5106c822bd2a79839679c65f10800ec264e43aa838307d362b4514dd90e548",
+  "Ni_sites": [
+    1,
+    2,
+    8,
+    9
+  ],
+  "Ni_per_cell": 4,
+  "cell_bohr": [
+    [
+      4.750412429345507,
+      -2.742651894844367,
+      17.34404495173112
+    ],
+    [
+      -4.750412429345507,
+      -2.742651894844367,
+      17.34404495173112
+    ],
+    [
+      0.0,
+      -10.97060757937749,
+      17.34404495173112
+    ]
+  ],
+  "atomic_positions_bohr": [
+    [
+      3.242858222993801e-06,
+      -10.97057613143896,
+      26.46166999184339
+    ],
+    [
+      -3.606430052569671e-06,
+      -10.9706610672088,
+      34.24249306169327
+    ],
+    [
+      4.133079583666018e-05,
+      -10.97056388983553,
+      21.07291486720483
+    ],
+    [
+      2.936882726112453e-05,
+      -10.97058253133944,
+      39.6312368053978
+    ],
+    [
+      -1.829867410756784,
+      -2.865453486074618,
+      10.9248645485455
+    ],
+    [
+      1.56656821717625,
+      -3.017432112853591,
+      15.09117945379524
+    ],
+    [
+      -3.396496963307941,
+      -10.81868436815672,
+      32.43527952725245
+    ],
+    [
+      2.186663828551896e-05,
+      -5.485297082589843,
+      17.78969486762467
+    ],
+    [
+      -3.447863225931626e-05,
+      -5.485282973305697,
+      25.57036488899357
+    ],
+    [
+      -4.409609794671264e-05,
+      -5.485311649368465,
+      12.40089297115186
+    ],
+    [
+      -3.217488406523537e-05,
+      -5.48531746076486,
+      30.95919837946383
+    ],
+    [
+      -1.566531331709146,
+      -13.43850552702459,
+      36.9410039070525
+    ],
+    [
+      -1.829768437715476,
+      -8.350713699878325,
+      19.59691463760201
+    ],
+    [
+      3.396530655739566,
+      -5.637233987660651,
+      19.59687975311728
+    ],
+    [
+      1.5666326184254,
+      -8.502675395931545,
+      23.76320736754592
+    ],
+    [
+      1.829862355233011,
+      -13.59044842800292,
+      41.10725494596008
+    ],
+    [
+      -3.396468370625097,
+      -5.333303335025357,
+      23.76324044708661
+    ],
+    [
+      -1.566649097315407,
+      -7.953223529274635,
+      28.26890568237268
+    ],
+    [
+      3.396421573845519,
+      -11.12262682865531,
+      28.26895636242902
+    ],
+    [
+      1.829784737934807,
+      -8.105220206271749,
+      32.43519608580031
+    ]
+  ],
+  "settings": {
+    "mesh": [
+      4,
+      4,
+      4
+    ],
+    "k_representatives": 36,
+    "ecutwfc_Ry": 90,
+    "ecutrho_Ry": 1200,
+    "conv_thr_Ry": "1e-8",
+    "Ni_per_cell": 4
+  },
+  "contrast_source_sha256": "65bbb0224fd87cbb8e0c0e0c1e94ce57e385b5936719085ac4f1d03946034102",
+  "array": "0-3%4",
+  "ranks_per_case": 56,
+  "wall_seconds_per_case": 7200,
+  "hp_or_relaxation_jobs": 0,
+  "estimated_core_hours_from_four_reference_SCFs": "210.7933333333333333333333333",
+  "maximum_requested_core_hours": 448,
+  "decision": "Compare A-type against the four tested states and the three identifiable neutron exchange combinations before considering any larger production batch."
+}

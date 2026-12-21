@@ -1,0 +1,8 @@
+&INPUTHP
+ prefix = 'hp_v0', outdir = './work',
+ nq1 = 2, nq2 = 2, nq3 = 2,
+ find_atpert = 4,
+ conv_thr_chi = 1.0d-8, iverbosity = 2, max_seconds = 27600,
+ perturb_only_atom(3) = .true.,
+ start_q = 5, last_q = 5,
+/

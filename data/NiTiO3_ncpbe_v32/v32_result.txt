@@ -1,0 +1,7 @@
+cfg02 1 -2215.22492342 Fermi energy is    11.7124
+cfg03 1 -2215.22422348 Fermi energy is    11.6875
+NC PBE (U=0) cfg03-A = +2.3808 meV/Ni  (NC PBE+U: +0.1824; PAW PBE+U: -0.1917)
+JobID             State    Elapsed  AllocCPUS 
+------------ ---------- ---------- ---------- 
+7059183_0     COMPLETED   00:15:06         56 
+7059183_1     COMPLETED   00:13:48         56 

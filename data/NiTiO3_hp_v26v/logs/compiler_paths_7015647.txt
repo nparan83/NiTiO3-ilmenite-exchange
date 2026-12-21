@@ -1,0 +1,3 @@
+MPIIFORT=/arf/sw/comp/oneapi/2023.0/mpi/2021.8.0//bin/mpiifort
+IFORT=/arf/sw/comp/oneapi/2023.0/compiler/2023.0.0/linux/bin/intel64/ifort
+ICC=/arf/sw/comp/oneapi/2023.0/compiler/2023.0.0/linux/bin/intel64/icc

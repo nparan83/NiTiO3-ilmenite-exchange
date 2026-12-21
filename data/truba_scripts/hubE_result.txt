@@ -1,0 +1,39 @@
+NiTiO3_v0_exchange_v28/v0_u661_cfg02/scf.out
+   U[Ni1-3d=6.61 Ni2-3d=6.61]  E=-1978.58493834 Ry  E_Hub=0.24999112 Ry
+   Ni m:  | Ti m:  | sum|Ti|=0.0000
+NiTiO3_v0_exchange_v28/v0_u661_cfg03/scf.out
+   U[Ni1-3d=6.61 Ni2-3d=6.61]  E=-1978.58499469 Ry  E_Hub=0.24957211 Ry
+   Ni m:  | Ti m:  | sum|Ti|=0.0000
+NiTiO3_k2_v29/v0_op6_cfg02/scf.out
+   U[Ni1-3d=6.61 Ni2-3d=6.61 O-2p=6.0]  E=-1976.31839178 Ry  E_Hub=2.36402855 Ry
+   Ni m:  | Ti m:  | sum|Ti|=0.0000
+NiTiO3_k2_v29/v0_op6_cfg03/scf.out
+   U[Ni1-3d=6.61 Ni2-3d=6.61 O-2p=6.0]  E=-1976.31845778 Ry  E_Hub=2.36352136 Ry
+   Ni m:  | Ti m:  | sum|Ti|=0.0000
+NiTiO3_k2_v29/v0_ti4_cfg02/scf.out
+   U[Ni1-3d=6.61 Ni2-3d=6.61 Ti-3d=4.0]  E=-1977.58649553 Ry  E_Hub=1.21423821 Ry
+   Ni m:  | Ti m:  | sum|Ti|=0.0000
+NiTiO3_k2_v29/v0_ti4_cfg03/scf.out
+   U[Ni1-3d=6.61 Ni2-3d=6.61 Ti-3d=4.0]  E=-1977.58622290 Ry  E_Hub=1.21376470 Ry
+   Ni m:  | Ti m:  | sum|Ti|=0.0000
+NiTiO3_k2_v30/v0_ti4_cfg01/scf.out
+   U[Ni1-3d=6.61 Ni2-3d=6.61 Ti-3d=4.0]  E=-1977.58613699 Ry  E_Hub=1.21325459 Ry
+   Ni m:  | Ti m:  | sum|Ti|=0.0000
+NiTiO3_k2_v30/v0_ti4_cfg04/scf.out
+   U[Ni1-3d=6.61 Ni2-3d=6.61 Ti-3d=4.0]  E=-1977.58607934 Ry  E_Hub=1.21371774 Ry
+   Ni m:  | Ti m:  | sum|Ti|=0.0000
+NiTiO3_k2_v30/v0_ti6_cfg02/scf.out
+   U[Ni1-3d=6.61 Ni2-3d=6.61 Ti-3d=6.0]  E=-1977.11185579 Ry  E_Hub=1.64357000 Ry
+   Ni m:  | Ti m:  | sum|Ti|=0.0000
+NiTiO3_k2_v30/v0_ti6_cfg03/scf.out
+   U[Ni1-3d=6.61 Ni2-3d=6.61 Ti-3d=6.0]  E=-1977.11144688 Ry  E_Hub=1.64302540 Ry
+   Ni m:  | Ti m:  | sum|Ti|=0.0000
+NiTiO3_pdos_v40/u661/scf.out
+   U[Ni1-3d=6.61 Ni2-3d=6.61]  E=-1978.58493887 Ry  E_Hub=0.24998753 Ry
+   Ni m:  | Ti m:  | sum|Ti|=0.0000
+NiTiO3_pdos_v40/uo6/scf.out
+   U[O-2p=6.0 Ni1-3d=6.61 Ni2-3d=6.61]  E=-1976.31839230 Ry  E_Hub=2.36402901 Ry
+   Ni m:  | Ti m:  | sum|Ti|=0.0000
+NiTiO3_pdos_v40/uti4/scf.out
+   U[Ti-3d=4.0 Ni1-3d=6.61 Ni2-3d=6.61]  E=-1977.58649607 Ry  E_Hub=1.21423191 Ry
+   Ni m:  | Ti m:  | sum|Ti|=0.0000

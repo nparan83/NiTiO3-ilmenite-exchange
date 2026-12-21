@@ -1,0 +1,5 @@
+nc_pbe_cfg01/scf.in: OK
+nc_pbe_cfg04/scf.in: OK
+nc_u661_cfg01/scf.in: OK
+nc_u661_cfg04/scf.in: OK
+Intel-64 setup finished.

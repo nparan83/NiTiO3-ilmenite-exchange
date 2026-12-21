@@ -1,0 +1,91 @@
+array.slurm: OK
+baseline_registry.json: OK
+check_response.py: OK
+collect_results.sh: OK
+environment.sh: OK
+gather.py: OK
+map23r.py: OK
+merge.slurm: OK
+prepare.py: OK
+runtime.sha256: OK
+source.json: OK
+submit.sh: OK
+tasks.tsv: OK
+V0/a1q1/response.sha256: OK
+V0/a1q1/work/HP/hp_v0.dns.pert_1.q_1.dat: OK
+V0/a1q2/response.sha256: OK
+V0/a1q2/work/HP/hp_v0.dns.pert_1.q_2.dat: OK
+V0/a1q3/response.sha256: OK
+V0/a1q3/work/HP/hp_v0.dns.pert_1.q_3.dat: OK
+V0/a1q4/response.sha256: OK
+V0/a1q4/work/HP/hp_v0.dns.pert_1.q_4.dat: OK
+V0/a1q5/hp.in: OK
+V0/a1q6/response.sha256: OK
+V0/a1q6/work/HP/hp_v0.dns.pert_1.q_6.dat: OK
+V0/a1q7/response.sha256: OK
+V0/a1q7/work/HP/hp_v0.dns.pert_1.q_7.dat: OK
+V0/a1q8/hp.in: OK
+V0/a2q1/response.sha256: OK
+V0/a2q1/work/HP/hp_v0.dns.pert_2.q_1.dat: OK
+V0/a2q2/hp.in: OK
+V0/a2q3/response.sha256: OK
+V0/a2q3/work/HP/hp_v0.dns.pert_2.q_3.dat: OK
+V0/a2q4/response.sha256: OK
+V0/a2q4/work/HP/hp_v0.dns.pert_2.q_4.dat: OK
+V0/a2q5/hp.in: OK
+V0/a2q6/response.sha256: OK
+V0/a2q6/work/HP/hp_v0.dns.pert_2.q_6.dat: OK
+V0/a2q7/response.sha256: OK
+V0/a2q7/work/HP/hp_v0.dns.pert_2.q_7.dat: OK
+V0/a2q8/response.sha256: OK
+V0/a2q8/work/HP/hp_v0.dns.pert_2.q_8.dat: OK
+V0/a3q1/response.sha256: OK
+V0/a3q1/work/HP/hp_v0.dns.pert_3.q_1.dat: OK
+V0/a3q2/response.sha256: OK
+V0/a3q2/work/HP/hp_v0.dns.pert_3.q_2.dat: OK
+V0/a3q3/hp.in: OK
+V0/a3q4/response.sha256: OK
+V0/a3q4/work/HP/hp_v0.dns.pert_3.q_4.dat: OK
+V0/a3q5/hp.in: OK
+V0/a3q6/hp.in: OK
+V0/a3q7/response.sha256: OK
+V0/a3q7/work/HP/hp_v0.dns.pert_3.q_7.dat: OK
+V0/a3q8/response.sha256: OK
+V0/a3q8/work/HP/hp_v0.dns.pert_3.q_8.dat: OK
+V0/a4q1/response.sha256: OK
+V0/a4q1/work/HP/hp_v0.dns.pert_4.q_1.dat: OK
+V0/a4q2/response.sha256: OK
+V0/a4q2/work/HP/hp_v0.dns.pert_4.q_2.dat: OK
+V0/a4q3/response.sha256: OK
+V0/a4q3/work/HP/hp_v0.dns.pert_4.q_3.dat: OK
+V0/a4q4/response.sha256: OK
+V0/a4q4/work/HP/hp_v0.dns.pert_4.q_4.dat: OK
+V0/a4q5/response.sha256: OK
+V0/a4q5/work/HP/hp_v0.dns.pert_4.q_5.dat: OK
+V0/a4q6/response.sha256: OK
+V0/a4q6/work/HP/hp_v0.dns.pert_4.q_6.dat: OK
+V0/a4q7/hp.in: OK
+V0/a4q8/hp.in: OK
+V0/merge/compute.in: OK
+V0/merge/sum_a1.in: OK
+V0/merge/sum_a2.in: OK
+V0/merge/sum_a3.in: OK
+V0/merge/sum_a4.in: OK
+/arf/scratch/nparan/NiTiO3/NiTiO3_hp_v26r/rescue_u/bin/hp_cg100.x: OK
+/arf/scratch/nparan/NiTiO3/NiTiO3_hp_v23/V0/work/hp_v0.save/data-file-schema.xml: OK
+Intel-64 setup finished.
+/arf/sw/comp/oneapi/2023.0/mpi/2021.8.0//bin/mpirun
+{
+  "atom": 1,
+  "q": 8,
+  "status": "RESPONSE_VERIFIED",
+  "launcher_exit": 0,
+  "CG100_verified": true,
+  "NSCF_bands_completed": true,
+  "NSCF_eigenvalue_warnings": [],
+  "time_limit_reported": false,
+  "response_converged": true,
+  "private_save_regular_bytes_removed": 4766849255,
+  "cleanup_files": 0,
+  "cleanup_bytes": 0
+}

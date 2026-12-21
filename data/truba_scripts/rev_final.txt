@@ -1,0 +1,60 @@
+== NiTiO3_rev_v43
+  hq1_f200_cfg01             done=1 exx_loops=0
+  hq1_f200_cfg02             done=1 exx_loops=1
+  hq1_f200_cfg03             done=1 exx_loops=0
+  hq1_f200_cfg04             done=1 exx_loops=0
+  hq1_f400_cfg01             done=0 exx_loops=0
+  hq1_f400_cfg02             done=0 exx_loops=0
+  hq1_f400_cfg03             done=0 exx_loops=0
+  hq1_f400_cfg04             done=0 exx_loops=0
+== NiTiO3_rev_v44
+  r_n5ti33_cfg01             done=1 exx_loops=0
+  r_n5ti33_cfg02             done=1 exx_loops=0
+  r_n5ti33_cfg03             done=1 exx_loops=0
+  r_n5ti33_cfg04             done=1 exx_loops=0
+== PAW four-state sets (meV/Ni, meV, T)
+U6.61              FM-A=+2.6099 N1-A=-0.1917 N2-A=+0.1484 | J1+J5=+0.4422 J4=+0.1892 J2+3J6=+1.4750 | Bsat(A)=40.4 T
+U6.61+Ti2          FM-A=+1.8509 N1-A=+0.3908 N2-A=+0.7921 | J1+J5=+0.1113 J4=+0.1208 J2+3J6=+1.1261 | Bsat(A)=28.7 T
+U6.61+Ti4          FM-A=+1.2195 N1-A=+0.9273 N2-A=+1.4156 | J1+J5=-0.1872 J4=+0.0609 J2+3J6=+0.8539 | Bsat(A)=18.9 T
+U6.61+Ti6          FM-A=+0.7638 N1-A=+1.3909 N2-A=+1.9954 | J1+J5=-0.4371 J4=+0.0133 J2+3J6=+0.6841 | Bsat(A)=11.8 T
+U6.61+O6           FM-A=+0.9226 N1-A=-0.2245 N2-A=+0.0177 | J1+J5=+0.1882 J4=+0.0567 J2+3J6=+0.5824 | Bsat(A)=14.3 T
+U5.0+Ti4           FM-A=+1.8903 N1-A=+1.6540 N2-A=+2.2348 | J1+J5=-0.3331 J4=+0.1091 J2+3J6=+1.2356 | Bsat(A)=29.3 T
+NC U5.0            FM-A=+3.3976 N1-A=+0.7428 N2-A=+1.0917 | J1+J5=+0.2605 J4=+0.2541 J2+3J6=+1.8733 | Bsat(A)=52.6 T
+  moments cfg01 Ti2 +1.706 +1.706 +1.706 +1.706 | Ti +0.0504 O +0.0434 || U5Ti4 +1.671 +1.671 +1.671 +1.671 | Ti +0.0558 O +0.0535
+  moments cfg02 Ti2 +1.704 -1.704 -1.704 +1.704 | Ti -0.0358 O +0.0407 || U5Ti4 +1.669 -1.669 -1.669 +1.669 | Ti -0.0400 O +0.0516
+  moments cfg03 Ti2 +1.706 -1.706 +1.706 -1.706 | Ti -0.0123 O -0.0021 || U5Ti4 +1.672 -1.672 +1.672 -1.672 | Ti -0.0143 O -0.0021
+  moments cfg04 Ti2 +1.706 +1.706 -1.706 -1.706 | Ti +0.0023 O -0.0023 || U5Ti4 +1.672 +1.672 -1.672 -1.672 | Ti +0.0023 O -0.0025
+== Hellmann-Feynman: g_Ti(N1)-g_Ti(A) vs U_Ti; integral vs total-energy change (meV/Ni)
+  U_Ti= 0.01  dg=+0.001778  N1-A=-0.1887
+  U_Ti= 2.00  dg=-0.000656  N1-A=+0.3908
+  U_Ti= 4.00  dg=+0.001992  N1-A=+0.9273
+  U_Ti= 6.00  dg=+0.003884  N1-A=+1.3909
+  0->4: int dg dU = +0.6131  vs  dE = +1.1160 | 0->6: +2.0821 vs +1.5796
+== HSE06 ecutfock test (nqx=1x1x1) and production loops (nqx=2x2x2)
+HSE q1 f200 k3     FM-A=+2.1087 N1-A=+2.0090 N2-A=+2.3814 | J1+J5=-0.3803 J4=+0.1447 J2+3J6=+1.2406 | Bsat(A)=32.7 T
+HSE q1 f200 k-1    FM-A=+2.1597 N1-A=+2.0582 N2-A=+2.4307 | J1+J5=-0.3882 J4=+0.1489 J2+3J6=+1.2661 | Bsat(A)=33.5 T
+Traceback (most recent call last):
+  File "/arf/scratch/nparan/NiTiO3/rev_result.py", line 44, in <module>
+    for k in (3, -1): quad(f'HSE q1 f{f} k{k}', {c: f'NiTiO3_rev_v43/hq1_f{f}_{c}' for c in C}, k)
+  File "/arf/scratch/nparan/NiTiO3/rev_result.py", line 11, in quad
+    e = {c: E(p[c], k) for c in p}; e1, e3, e4 = [(e[c]-e['cfg02'])*Ry/4 for c in ('cfg01', 'cfg03', 'cfg04')]
+  File "/arf/scratch/nparan/NiTiO3/rev_result.py", line 11, in <dictcomp>
+    e = {c: E(p[c], k) for c in p}; e1, e3, e4 = [(e[c]-e['cfg02'])*Ry/4 for c in ('cfg01', 'cfg03', 'cfg04')]
+  File "/arf/scratch/nparan/NiTiO3/rev_result.py", line 6, in E
+    return [float(x) for x in re.findall(r'^!+\s+total energy\s+=\s+(\S+) Ry', t, re.M)][k]
+IndexError: list index out of range
+== v44: U_Ni 5.0 + U_Ti 3.3
+U5.0+Ti3.3         FM-A=+2.1516 N1-A=+1.4174 N2-A=+1.9534 | J1+J5=-0.2032 J4=+0.1346 J2+3J6=+1.3438 | Bsat(A)=33.3 T
+  moments cfg01 +1.671 +1.671 +1.671 +1.671 | Ti +0.0559 O +0.0536
+  moments cfg02 +1.669 -1.669 -1.669 +1.669 | Ti -0.0401 O +0.0511
+  moments cfg03 +1.671 -1.671 +1.671 -1.671 | Ti -0.0141 O -0.0021
+  moments cfg04 +1.671 +1.671 -1.671 -1.671 | Ti +0.0025 O -0.0024
+     7121639_0    nti-rev41   01:12:40         56  COMPLETED 
+7121639_[1-13+    nti-rev41   00:00:00          0 CANCELLED+ 
+7121640_[0-3%+    nti-rev42   00:00:00          0 CANCELLED+ 
+7121641_[0-7%+    nti-rev43   00:00:00          0 CANCELLED+ 
+     7137503_0    nti-rev44   00:53:00         56  COMPLETED 
+     7137503_1    nti-rev44   01:03:05         56  COMPLETED 
+     7137503_2    nti-rev44   00:48:48         56  COMPLETED 
+     7137503_3    nti-rev44   01:10:10         56  COMPLETED 
+core-hours (v41-v44): 287.2

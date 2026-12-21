@@ -1,0 +1,85 @@
+v0_u5_fm/scf.in: OK
+Loading ccl version 2021.8.0
+Loading clck version 2021.7.2
+Loading tbb version 2021.8.0
+Loading tbb32 version 2021.8.0
+Loading mkl version 2023.0.0
+Loading compiler-rt version 2023.0.0
+Loading mkl32 version 2023.0.0
+Loading compiler-rt32 version 2023.0.0
+Loading dal version 2023.0.0
+Loading debugger version 2023.0.0
+Loading dev-utilities version 2021.8.0
+Loading dnnl version 2023.0.0
+Loading dnnl-cpu-gomp version 2023.0.0
+Loading dnnl-cpu-iomp version 2023.0.0
+Loading dnnl-cpu-tbb version 2023.0.0
+Loading dpct version 2023.0.0
+Loading dpl version 2022.0.0
+Loading icc version 2023.0.0
+Loading icc32 version 2023.0.0
+Loading init_opencl version 2023.0.0
+Loading inspector version 2023.0.0
+Loading intel_ippcp_ia32 version 2021.6.3
+
+For a full Intel(R) Integrated Performance Primitives Cryptography functionality, you should load Intel(R) oneAPI Compiler and Intel(R) oneAPI Threading Building Blocks modules.
+
+Loading intel_ippcp_intel64 version 2021.6.3
+
+For a full Intel(R) Integrated Performance Primitives Cryptography functionality, you should load Intel(R) oneAPI Compiler and Intel(R) oneAPI Threading Building Blocks modules.
+
+Loading intel_ipp_ia32 version 2021.7.0
+
+For a full Intel(R) Integrated Performance Primitives functionality, you should load Intel(R) oneAPI Compiler and Intel(R) oneAPI Threading Building Blocks modules.
+
+Loading intel_ipp_intel64 version 2021.7.0
+
+For a full Intel(R) Integrated Performance Primitives functionality, you should load Intel(R) oneAPI Compiler and Intel(R) oneAPI Threading Building Blocks modules.
+
+Loading mpi version 2021.8.0
+Loading compiler version 2023.0.0
+Loading oclfpga version 2023.0.0
+  Load "debugger" to debug DPC++ applications with the gdb-oneapi debugger.
+  Load "dpl" for additional DPC++ APIs: https://github.com/oneapi-src/oneDPL
+Loading compiler32 version 2023.0.0
+  Load "debugger" to debug DPC++ applications with the gdb-oneapi debugger.
+  Load "dpl" for additional DPC++ APIs: https://github.com/oneapi-src/oneDPL
+Loading advisor version 2023.0.0
+Loading vpl version 2023.0.0
+Loading itac version 2021.8.0
+Loading vtune version 2023.0.0
+
+Loading comp/oneapi/2023
+  Loading requirement: /arf/sw/modulefiles/comp/oneapi/2023-modules/ccl/2021.8.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/clck/2021.7.2
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/tbb/2021.8.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/tbb32/2021.8.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/compiler-rt/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/mkl/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/compiler-rt32/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/mkl32/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/dal/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/debugger/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/dev-utilities/2021.8.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/dnnl/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/dnnl-cpu-gomp/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/dnnl-cpu-iomp/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/dnnl-cpu-tbb/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/dpct/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/dpl/2022.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/icc/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/icc32/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/init_opencl/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/inspector/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/intel_ippcp_ia32/2021.6.3
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/intel_ippcp_intel64/2021.6.3
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/intel_ipp_ia32/2021.7.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/intel_ipp_intel64/2021.7.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/mpi/2021.8.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/oclfpga/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/compiler/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/compiler32/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/advisor/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/vpl/2023.0.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/itac/2021.8.0
+    /arf/sw/modulefiles/comp/oneapi/2023-modules/vtune/2023.0.0

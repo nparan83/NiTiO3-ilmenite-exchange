@@ -1,0 +1,76 @@
+{
+  "purpose": "Finish the nine missing V0 HP responses and merge all 32 after validation.",
+  "seed_directory": "/arf/scratch/nparan/NiTiO3/NiTiO3_hp_v23/V0/work/hp_v0.save",
+  "seed_xml_sha256": "960035e48eb86fa46737f4767ca88d77066c5fd56deb38cb80b6c69106e4cb31",
+  "binary": "/arf/scratch/nparan/NiTiO3/NiTiO3_hp_v26r/rescue_u/bin/hp_cg100.x",
+  "binary_sha256": "cb46545182b51a2ec391275901ba18489948dcd5ece99b16b1ebe5d742eb3cef",
+  "compiler64_directory": "/arf/scratch/nparan/NiTiO3/NiTiO3_hp_v26r/compiler64",
+  "baseline_responses": 23,
+  "required_responses": 32,
+  "missing": [
+    [
+      1,
+      5
+    ],
+    [
+      1,
+      8
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      4,
+      7
+    ],
+    [
+      4,
+      8
+    ]
+  ],
+  "reference_archive": "NiTiO3_hp_v26u_results.tar.gz",
+  "reference_archive_sha256": "40508e8545df121221fbae8afd36e41e6f3a2be3e34b861e5ce2e93267224910",
+  "reference_verification_sha256": "39b017f440c8396bb78575e7d5e05378e870c8db7237f1db4b0db94a9d13a47e",
+  "U_input_eV": 5,
+  "CG_maxiter": 100,
+  "NSCF_threshold_Ry": "1e-11",
+  "response_threshold": "1e-8",
+  "q_mesh": [
+    2,
+    2,
+    2
+  ],
+  "response_array": {
+    "tasks": 9,
+    "concurrency": 4,
+    "ranks_per_task": 56,
+    "pools": 2,
+    "wall_seconds": 28800,
+    "hp_max_seconds": 27600
+  },
+  "merge": {
+    "ranks": 56,
+    "wall_seconds": 600,
+    "dependency": "afterany response array; merge requires all 32 validated matrices"
+  },
+  "maximum_requested_core_hours": "4041.333333333333333333333333",
+  "estimated_response_core_hours_from_single_reference": "2830.10",
+  "interpretation": "The merge yields a first V0 U_out at fixed U_in=5 eV and a 2x2x2 q mesh. Self-consistency and q-mesh dependence remain separate checks."
+}

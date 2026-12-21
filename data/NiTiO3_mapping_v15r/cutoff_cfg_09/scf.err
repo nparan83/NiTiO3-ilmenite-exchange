@@ -1,0 +1,4 @@
+Abort(328) on node 28 (rank 28 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 328) - process 28
+Abort(328) on node 32 (rank 32 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 328) - process 32
+Abort(328) on node 36 (rank 36 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 328) - process 36
+Abort(328) on node 40 (rank 40 in comm 0): application called MPI_Abort(MPI_COMM_WORLD, 328) - process 40

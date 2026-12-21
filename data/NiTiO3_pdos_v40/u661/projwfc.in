@@ -1,0 +1,4 @@
+&projwfc
+  prefix = 'pdos_u661', outdir = './work',
+  ngauss = 0, degauss = 0.01, DeltaE = 0.02, filpdos = 'pdos_u661'
+/
