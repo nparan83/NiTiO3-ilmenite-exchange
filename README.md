@@ -1,5 +1,7 @@
 # NiTiO3 exchange benchmark: input files, total energies and analysis scripts
 
+[![DOI](https://zenodo.org/badge/github/1505553066.svg)](https://doi.org/10.5281/zenodo.25487276)
+
 Data and code for the manuscript
 
 > N. Paran, *First-principles calculations favour the other branch of a degenerate neutron spin model of ilmenite NiTiO3*, submitted to *Physica B: Condensed Matter* (2026).
@@ -70,4 +72,6 @@ Data: CC BY 4.0 (`LICENSE`). Code (`code/`, `figures/`, `data/**/*.py`, `data/**
 
 ## How to cite
 
-Cite the manuscript and this dataset (Zenodo DOI in the badge after the first release).
+Cite the manuscript and this dataset:
+
+N. Paran, *NiTiO3 exchange benchmark: input files, total energies and analysis scripts* [dataset], Zenodo, 2026. Version 1.0.0: https://doi.org/10.5281/zenodo.25487277 (all versions: https://doi.org/10.5281/zenodo.25487276).
