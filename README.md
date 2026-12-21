@@ -76,4 +76,4 @@ Data: CC BY 4.0 (`LICENSE`). Code (`code/`, `figures/`, `data/**/*.py`, `data/**
 
 Cite the manuscript and this dataset:
 
-N. Paran, *NiTiO3 exchange benchmark: input files, total energies and analysis scripts* [dataset], Zenodo, 2026. Version 1.0.0: https://doi.org/10.5281/zenodo.25487277 (all versions: https://doi.org/10.5281/zenodo.25487276).
+N. Paran, *NiTiO3 exchange benchmark: input files, total energies and analysis scripts* [dataset], Zenodo, 2026. Version 1.0.1 (submitted version): https://doi.org/10.5281/zenodo.25489562; version 1.0.0: https://doi.org/10.5281/zenodo.25487277 (all versions: https://doi.org/10.5281/zenodo.25487276).
