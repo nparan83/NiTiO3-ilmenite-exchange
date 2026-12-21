@@ -6,7 +6,7 @@ Data and code for the manuscript
 
 > N. Paran, *First-principles calculations favour the other branch of a degenerate neutron spin model of ilmenite NiTiO3*, submitted to *Physica B: Condensed Matter* (2026).
 
-All DFT calculations were run with Quantum ESPRESSO 7.2 on TRUBA (TÜBİTAK ULAKBİM). Every number in Tables 1–3, Figs. 2–5 and the Supplementary Material can be traced to a file listed below.
+All DFT calculations were run with Quantum ESPRESSO 7.2 on TRUBA (TÜBİTAK ULAKBİM). Every number in Tables 1–5, Figs. 2–5 and the Supplementary Material can be traced to a file listed below.
 
 ## Layout
 
@@ -34,11 +34,11 @@ Configurations: `cfg01` FM, `cfg02` A-type (experimental order), `cfg03` N1, `cf
 | Table 2, + *U*_O-2p = 6 eV | `NiTiO3_k2_v29/v0_op6_cfg02, cfg03`; `NiTiO3_rev_v41/r_op6_cfg01, cfg04` |
 | Table 2, *U*_Ni = 5.0 + *U*_Ti = 4 eV | `NiTiO3_rev_v41/r_n5ti4_cfg01–04` |
 | Table 2, *U*_Ni = 5.0 + *U*_Ti = 3.3 eV | `NiTiO3_rev_v44/r_n5ti33_cfg01–04` |
-| Table 3, NC PBE | `NiTiO3_ncpbe_v32/nc_pbe_cfg02, cfg03`; `NiTiO3_nc4_v34/nc_pbe_cfg01, cfg04` |
-| Table 3, NC PBE+*U* 5.0 eV | `NiTiO3_rev_v42/nc_u5_cfg01–04` |
-| Table 3, NC PBE+*U* 6.61 eV | `NiTiO3_hse_v31/nc_u661_cfg02, cfg03`; `NiTiO3_nc4_v34/nc_u661_cfg01, cfg04` (`nc_chain.py` → `v34_result.txt`) |
-| Table 3, HSE06, *q* 1×1×1 | `NiTiO3_rev_v43/hq1_f200_cfg01–04` (the `hq1_f400_*` runs were killed for memory and are not used) |
-| Table 3, HSE06, *q* 2×2×2 | `NiTiO3_hse_v37/nc_hse_cfg02`; `NiTiO3_hse_v38/nc_hse_cfg01, cfg03, cfg04` (`hse4.py` → `v38_result.txt`) |
+| Table 4, NC PBE | `NiTiO3_ncpbe_v32/nc_pbe_cfg02, cfg03`; `NiTiO3_nc4_v34/nc_pbe_cfg01, cfg04` |
+| Table 4, NC PBE+*U* 5.0 eV | `NiTiO3_rev_v42/nc_u5_cfg01–04` |
+| Table 4, NC PBE+*U* 6.61 eV | `NiTiO3_hse_v31/nc_u661_cfg02, cfg03`; `NiTiO3_nc4_v34/nc_u661_cfg01, cfg04` (`nc_chain.py` → `v34_result.txt`) |
+| Table 4, HSE06, *q* 1×1×1 | `NiTiO3_rev_v43/hq1_f200_cfg01–04` (the `hq1_f400_*` runs were killed for memory and are not used) |
+| Table 4, HSE06, *q* 2×2×2 | `NiTiO3_hse_v37/nc_hse_cfg02`; `NiTiO3_hse_v38/nc_hse_cfg01, cfg03, cfg04` (`hse4.py` → `v38_result.txt`) |
 | NC cutoff test (120/480 Ry) | `NiTiO3_ncconv_v39/nc_e120_cfg01–04` |
 | Collected PAW revision values | `truba_scripts/rev_result.py` → `rev_final.txt` |
 
@@ -48,10 +48,10 @@ Configurations: `cfg01` FM, `cfg02` A-type (experimental order), `cfg03` N1, `cf
 |---|---|
 | Linear-response *U*_Ni = 6.605 eV | `data/NiTiO3_hp_v26v/V0/merge/hp_v0.Hubbard_parameters.dat` |
 | Kohn–Sham gaps | `data/truba_scripts/gap.py` → `gap_result.txt` |
-| Hubbard energy decomposition | `data/truba_scripts/hubE.py` → `hubE_result.txt` |
-| PDOS (PAW, three settings) | `data/NiTiO3_pdos_v40/` (`truba_scripts/pdos_an.py`, `v40_result.txt`) |
+| Hubbard energy decomposition; Ti-3d occupation terms (Sec. 3.2) | `data/truba_scripts/hubE.py` → `hubE_result.txt`; `data/NiTiO3_rev_v41/r_ti001_cfg02, cfg03` |
+| Orbital descriptors (Table 3) and PDOS (Supplementary Fig. S2) | `data/NiTiO3_pdos_v40/` (`truba_scripts/pdos_an.py`, `v40_result.txt`) |
 | 18-configuration mapping (Supplementary S1) | `data/NiTiO3_mapping_v19/` and `data/NiTiO3_mapping_v15r/` (checks); fit: `code/analysis/fit18.py` |
-| Magnon energies and intensities, mirror model, contrast *C* (Sec. 3.5, Fig. 5, Table S5) | `code/lswt/lswt_nto.py` → `code/lswt/tables/nto_*.csv` |
+| Magnon energies and intensities, mirror model, contrast *C* (Sec. 3.5, Fig. 5, Table 5) | `code/lswt/lswt_nto.py` → `code/lswt/tables/nto_*.csv` |
 
 ## Figures
 
@@ -61,6 +61,8 @@ Configurations: `cfg01` FM, `cfg02` A-type (experimental order), `cfg03` N1, `cf
 | Fig. 2 | `figures/fig2_onsite.py` | Four-state energies typed from the result files above. |
 | Figs. 3, 4, 5 | `figures/fig3_fig4_fig5.py` | Recorded analysis cells; run from `code/lswt/tables/`. The original run used a figure-style helper that is replaced by stubs, so fonts may differ. |
 | Fig. S3 | `figures/figS3_sqw.py` | Same remark. |
+
+Numbering follows the submitted version (v1.0.1 of this archive); v1.0.0 used an earlier table numbering in which Table 4 was Table 3.
 
 ## Conventions
 
