@@ -6,7 +6,7 @@ Data and code for the manuscript
 
 > N. Paran, *First-principles calculations favour the other branch of a degenerate neutron spin model of ilmenite NiTiO3*, submitted to *Physica B: Condensed Matter* (2026).
 
-All DFT calculations were run with Quantum ESPRESSO 7.2 on TRUBA (TÜBİTAK ULAKBİM). Every number in Tables 1–5, Figs. 2–5 and the Supplementary Material can be traced to a file listed below.
+All DFT calculations were run with Quantum ESPRESSO 7.2 on TRUBA (TÜBİTAK ULAKBİM). Every number in Tables 1–5, Figs. 2–6 and the Supplementary Material can be traced to a file listed below.
 
 ## Layout
 
@@ -60,9 +60,9 @@ Configurations: `cfg01` FM, `cfg02` A-type (experimental order), `cfg03` N1, `cf
 | Fig. 1 | `figures/fig1/fig1_NiTiO3.py` | Panel (a) is the VESTA render `fig1a_vesta.png` of `NiTiO3_magcell_2c_v3.vesta` (arrow colours and bond radius 0 set in the VESTA GUI). |
 | Fig. 2 | `figures/fig2_onsite.py` | Four-state energies typed from the result files above. |
 | Figs. 3, 4, 5 | `figures/fig3_fig4_fig5.py` | Recorded analysis cells; run from `code/lswt/tables/`. The original run used a figure-style helper that is replaced by stubs, so fonts may differ. |
-| Fig. S3 | `figures/figS3_sqw.py` | Same remark. |
+| Fig. 6 | `figures/figS3_sqw.py` | Same remark (script name kept from an earlier draft, where this was Fig. S3). |
 
-Numbering follows the submitted version (v1.0.1 of this archive); v1.0.0 used an earlier table numbering in which Table 4 was Table 3.
+Numbering follows the submitted version (v1.0.2 of this archive). Earlier archives used draft numbering: in v1.0.0 Table 4 was Table 3, and in v1.0.0–v1.0.1 Fig. 6 was Supplementary Fig. S3.
 
 ## Conventions
 
